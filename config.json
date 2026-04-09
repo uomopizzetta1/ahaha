@@ -1,0 +1,8 @@
+{
+  "channels": [123456789012345678, 987654321098765432],
+  "limit_low": 20,
+  "limit_high": 50,
+  "slowmode_normal": 2,
+  "slowmode_medium": 5,
+  "slowmode_high": 10
+}
